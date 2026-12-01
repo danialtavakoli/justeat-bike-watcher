@@ -214,6 +214,7 @@
       "name": "Bologna",
       "slug": "bologna",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -828,6 +829,6 @@
       "open": true
     }
   },
-  "last_check": "2026-11-30T10:27:58+00:00",
+  "last_check": "2026-12-01T00:02:41+00:00",
   "schema": 2
 }
