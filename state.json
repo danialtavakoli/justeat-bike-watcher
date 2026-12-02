@@ -98,10 +98,12 @@
       "name": "Reggio Emilia",
       "slug": "reggio-emilia",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -127,15 +129,15 @@
       "name": "Rimini",
       "slug": "rimini",
       "dropdown": [
-        "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:185": {
       "name": "Modena",
@@ -193,6 +195,7 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -206,15 +209,15 @@
         }
       ],
       "offered": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:193": {
       "name": "Bologna",
       "slug": "bologna",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -352,6 +355,7 @@
       "name": "Genoa",
       "slug": "genoa",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -361,6 +365,7 @@
         }
       ],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -418,12 +423,15 @@
       "name": "Livorno",
       "slug": "livorno",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
-      "postings": [],
+      "postings": [
+        {
+          "vehicle": "Driver Scooter",
+          "shift": "Friday and weekend evenings"
+        }
+      ],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -571,6 +579,7 @@
       "name": "Como",
       "slug": "como",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -829,6 +838,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-01T12:52:15+00:00",
+  "last_check": "2026-12-02T11:58:34+00:00",
   "schema": 2
 }
