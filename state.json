@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-01T12:02:02+00:00",
+  "last_heartbeat": "2026-12-03T13:42:40+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -195,7 +195,6 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -209,10 +208,9 @@
         }
       ],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:193": {
       "name": "Bologna",
@@ -226,12 +224,12 @@
           "shift": "Friday and weekend evenings"
         },
         {
-          "vehicle": "Driver Car / Kombi",
+          "vehicle": "Driver E-Bike",
           "shift": "Friday and weekend evenings"
         }
       ],
       "offered": [
-        "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "open": false
@@ -838,6 +836,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-02T11:58:34+00:00",
+  "last_check": "2026-12-03T14:32:52+00:00",
   "schema": 2
 }
