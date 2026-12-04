@@ -86,10 +86,12 @@
       "name": "Parma",
       "slug": "parma",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -222,14 +224,9 @@
         {
           "vehicle": "Driver Scooter",
           "shift": "Friday and weekend evenings"
-        },
-        {
-          "vehicle": "Driver E-Bike",
-          "shift": "Friday and weekend evenings"
         }
       ],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "open": false
@@ -836,6 +833,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-03T14:32:52+00:00",
+  "last_check": "2026-12-04T09:18:43+00:00",
   "schema": 2
 }
