@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-03T13:42:40+00:00",
+  "last_heartbeat": "2026-12-04T17:20:22+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -197,6 +197,8 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
+        "Company Scooter",
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -210,6 +212,8 @@
         }
       ],
       "offered": [
+        "Company Scooter",
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -281,12 +285,15 @@
       "name": "Ferrara",
       "slug": "ferrara",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
-      "postings": [],
+      "postings": [
+        {
+          "vehicle": "Driver Scooter",
+          "shift": "Friday and weekend evenings"
+        }
+      ],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -395,21 +402,15 @@
       "name": "Novara",
       "slug": "novara",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
         {
           "vehicle": "Driver Scooter",
           "shift": "Friday and weekend evenings"
-        },
-        {
-          "vehicle": "Driver Car / Kombi",
-          "shift": "Friday and weekend evenings"
         }
       ],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -435,10 +436,17 @@
       "name": "Udine",
       "slug": "udine",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
-      "postings": [],
+      "postings": [
+        {
+          "vehicle": "Driver Scooter",
+          "shift": "Friday and weekend evenings"
+        }
+      ],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -618,6 +626,10 @@
         {
           "vehicle": "Driver Scooter",
           "shift": "Week lunch + weekend evenings"
+        },
+        {
+          "vehicle": "Driver Car / Kombi",
+          "shift": "Week lunch + weekend evenings"
         }
       ],
       "offered": [
@@ -630,9 +642,14 @@
       "name": "Varese",
       "slug": "varese",
       "dropdown": [
-        "Driver E-Bike"
+        "Driver E-Bike",
+        "Driver Scooter"
       ],
       "postings": [
+        {
+          "vehicle": "Driver E-Bike",
+          "shift": "Friday and weekend evenings"
+        },
         {
           "vehicle": "Driver Scooter",
           "shift": "Friday and weekend evenings"
@@ -660,11 +677,11 @@
       "name": "Busto Arsizio",
       "slug": "busto-arsizio",
       "dropdown": [
-        "Driver Car / Kombi"
+        "Driver Scooter"
       ],
       "postings": [
         {
-          "vehicle": "Driver Scooter",
+          "vehicle": "Driver Car / Kombi",
           "shift": "Friday and weekend evenings"
         }
       ],
@@ -720,6 +737,20 @@
       "name": "Ostia",
       "slug": "ostia",
       "dropdown": [
+        "Driver E-Bike",
+        "Driver Scooter"
+      ],
+      "postings": [],
+      "offered": [
+        "Driver E-Bike",
+        "Driver Scooter"
+      ],
+      "open": true
+    },
+    "coid:590": {
+      "name": "Taranto",
+      "slug": "taranto",
+      "dropdown": [
         "Driver Car / Kombi",
         "Driver E-Bike",
         "Driver Scooter"
@@ -731,18 +762,6 @@
         "Driver Scooter"
       ],
       "open": true
-    },
-    "coid:590": {
-      "name": "Taranto",
-      "slug": "taranto",
-      "dropdown": [
-        "Driver Scooter"
-      ],
-      "postings": [],
-      "offered": [
-        "Driver Scooter"
-      ],
-      "open": false
     },
     "coid:593": {
       "name": "Acilia",
@@ -833,6 +852,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-04T09:18:43+00:00",
+  "last_check": "2026-12-04T18:10:35+00:00",
   "schema": 2
 }
