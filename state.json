@@ -736,15 +736,13 @@
       "name": "Ostia",
       "slug": "ostia",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:590": {
       "name": "Taranto",
@@ -851,6 +849,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-05T00:53:35+00:00",
+  "last_check": "2026-12-05T09:06:42+00:00",
   "schema": 2
 }
