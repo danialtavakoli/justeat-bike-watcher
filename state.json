@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-04T17:20:22+00:00",
+  "last_heartbeat": "2026-12-05T17:25:14+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -62,8 +62,7 @@
       "name": "Milan",
       "slug": "milan",
       "dropdown": [
-        "Driver Car / Kombi",
-        "Driver Scooter"
+        "Driver Car / Kombi"
       ],
       "postings": [
         {
@@ -197,7 +196,6 @@
       "slug": "rome",
       "dropdown": [
         "Company Scooter",
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -212,7 +210,6 @@
       ],
       "offered": [
         "Company Scooter",
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -522,7 +519,6 @@
       "name": "Mestre",
       "slug": "mestre",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -749,16 +745,14 @@
       "slug": "taranto",
       "dropdown": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:593": {
       "name": "Acilia",
@@ -849,6 +843,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-05T09:06:42+00:00",
+  "last_check": "2026-12-05T18:15:25+00:00",
   "schema": 2
 }
