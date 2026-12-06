@@ -637,7 +637,6 @@
       "name": "Varese",
       "slug": "varese",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -654,7 +653,7 @@
         "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:400": {
       "name": "Piacenza",
@@ -843,6 +842,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-05T18:15:25+00:00",
+  "last_check": "2026-12-06T00:14:54+00:00",
   "schema": 2
 }
