@@ -129,15 +129,13 @@
       "name": "Rimini",
       "slug": "rimini",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:185": {
       "name": "Modena",
@@ -842,6 +840,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-06T05:02:31+00:00",
+  "last_check": "2026-12-06T14:40:50+00:00",
   "schema": 2
 }
