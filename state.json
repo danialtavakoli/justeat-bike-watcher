@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-05T17:25:14+00:00",
+  "last_heartbeat": "2026-12-06T21:41:42+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -351,7 +351,6 @@
       "name": "Genoa",
       "slug": "genoa",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -361,7 +360,6 @@
         }
       ],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -840,6 +838,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-06T14:40:50+00:00",
+  "last_check": "2026-12-06T22:31:57+00:00",
   "schema": 2
 }
