@@ -193,7 +193,6 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
-        "Company Scooter",
         "Driver Scooter"
       ],
       "postings": [
@@ -207,7 +206,6 @@
         }
       ],
       "offered": [
-        "Company Scooter",
         "Driver Scooter"
       ],
       "open": false
@@ -838,6 +836,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-07T04:00:00+00:00",
+  "last_check": "2026-12-07T14:51:57+00:00",
   "schema": 2
 }
