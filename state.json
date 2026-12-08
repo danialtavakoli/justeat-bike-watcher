@@ -304,15 +304,13 @@
       "name": "Bari",
       "slug": "bari",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:199": {
       "name": "Messina",
@@ -440,7 +438,6 @@
       "name": "Udine",
       "slug": "udine",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -450,7 +447,6 @@
         }
       ],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -527,6 +523,7 @@
       "name": "Mestre",
       "slug": "mestre",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -735,26 +732,22 @@
       "name": "Ostia",
       "slug": "ostia",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:590": {
       "name": "Taranto",
       "slug": "taranto",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -848,6 +841,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-08T04:33:21+00:00",
+  "last_check": "2026-12-08T16:08:24+00:00",
   "schema": 2
 }
