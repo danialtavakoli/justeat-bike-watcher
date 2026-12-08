@@ -1,11 +1,12 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-06T21:41:42+00:00",
+  "last_heartbeat": "2026-12-08T03:43:07+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
       "slug": "monza",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -15,6 +16,7 @@
         }
       ],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -23,6 +25,7 @@
       "name": "Brescia",
       "slug": "brescia",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -62,7 +65,8 @@
       "name": "Milan",
       "slug": "milan",
       "dropdown": [
-        "Driver Car / Kombi"
+        "Driver Car / Kombi",
+        "Driver Scooter"
       ],
       "postings": [
         {
@@ -129,13 +133,15 @@
       "name": "Rimini",
       "slug": "rimini",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:185": {
       "name": "Modena",
@@ -193,6 +199,8 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
+        "Company Scooter",
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -206,6 +214,8 @@
         }
       ],
       "offered": [
+        "Company Scooter",
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -294,13 +304,15 @@
       "name": "Bari",
       "slug": "bari",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:199": {
       "name": "Messina",
@@ -349,6 +361,7 @@
       "name": "Genoa",
       "slug": "genoa",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -358,6 +371,7 @@
         }
       ],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -608,21 +622,15 @@
       "name": "Trento",
       "slug": "trento",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
         {
           "vehicle": "Driver Scooter",
           "shift": "Week lunch + weekend evenings"
-        },
-        {
-          "vehicle": "Driver Car / Kombi",
-          "shift": "Week lunch + weekend evenings"
         }
       ],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -631,6 +639,7 @@
       "name": "Varese",
       "slug": "varese",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -647,7 +656,7 @@
         "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:400": {
       "name": "Piacenza",
@@ -665,11 +674,12 @@
       "name": "Busto Arsizio",
       "slug": "busto-arsizio",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
         {
-          "vehicle": "Driver Car / Kombi",
+          "vehicle": "Driver Scooter",
           "shift": "Friday and weekend evenings"
         }
       ],
@@ -725,13 +735,15 @@
       "name": "Ostia",
       "slug": "ostia",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:590": {
       "name": "Taranto",
@@ -836,6 +848,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-07T14:51:57+00:00",
+  "last_check": "2026-12-08T04:33:21+00:00",
   "schema": 2
 }
