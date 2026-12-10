@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-09T13:25:36+00:00",
+  "last_heartbeat": "2026-12-10T20:03:40+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -188,6 +188,7 @@
       "slug": "rome",
       "dropdown": [
         "Company Scooter",
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -202,6 +203,7 @@
       ],
       "offered": [
         "Company Scooter",
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -279,9 +281,14 @@
         {
           "vehicle": "Driver Scooter",
           "shift": "Friday and weekend evenings"
+        },
+        {
+          "vehicle": "Driver E-Bike",
+          "shift": "Friday and weekend evenings"
         }
       ],
       "offered": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "open": false
@@ -290,13 +297,15 @@
       "name": "Bari",
       "slug": "bari",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:199": {
       "name": "Messina",
@@ -442,14 +451,16 @@
       "slug": "ravenna",
       "dropdown": [
         "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
         "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:363": {
       "name": "Prato",
@@ -510,6 +521,7 @@
       "slug": "mestre",
       "dropdown": [
         "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -524,9 +536,10 @@
       ],
       "offered": [
         "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:394": {
       "name": "Perugia",
@@ -831,6 +844,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-10T05:17:08+00:00",
+  "last_check": "2026-12-10T20:53:49+00:00",
   "schema": 2
 }
