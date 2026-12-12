@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-10T20:03:40+00:00",
+  "last_heartbeat": "2026-12-12T04:00:18+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -353,7 +353,6 @@
       "slug": "genoa",
       "dropdown": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -364,10 +363,9 @@
       ],
       "offered": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:274": {
       "name": "Palermo",
@@ -433,6 +431,7 @@
       "name": "Udine",
       "slug": "udine",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -442,6 +441,7 @@
         }
       ],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -451,16 +451,14 @@
       "slug": "ravenna",
       "dropdown": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:363": {
       "name": "Prato",
@@ -494,10 +492,12 @@
       "name": "Salerno",
       "slug": "salerno",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -579,7 +579,6 @@
       "name": "Como",
       "slug": "como",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -733,13 +732,17 @@
       "name": "Ostia",
       "slug": "ostia",
       "dropdown": [
+        "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
+        "Driver Car / Kombi",
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:590": {
       "name": "Taranto",
@@ -842,6 +845,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-11T11:22:35+00:00",
+  "last_check": "2026-12-12T04:50:29+00:00",
   "schema": 2
 }
