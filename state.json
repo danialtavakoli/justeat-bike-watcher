@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-13T08:27:51+00:00",
+  "last_heartbeat": "2026-12-14T14:44:51+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -23,6 +23,7 @@
       "name": "Brescia",
       "slug": "brescia",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -32,9 +33,10 @@
         }
       ],
       "offered": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:170": {
       "name": "Verona",
@@ -279,14 +281,9 @@
         {
           "vehicle": "Driver Scooter",
           "shift": "Friday and weekend evenings"
-        },
-        {
-          "vehicle": "Driver E-Bike",
-          "shift": "Friday and weekend evenings"
         }
       ],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "open": false
@@ -628,6 +625,7 @@
       "name": "Varese",
       "slug": "varese",
       "dropdown": [
+        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -644,7 +642,7 @@
         "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": false
+      "open": true
     },
     "coid:400": {
       "name": "Piacenza",
@@ -840,6 +838,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-14T00:54:00+00:00",
+  "last_check": "2026-12-14T15:35:01+00:00",
   "schema": 2
 }
