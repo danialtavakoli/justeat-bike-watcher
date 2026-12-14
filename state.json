@@ -429,7 +429,6 @@
       "name": "Udine",
       "slug": "udine",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -439,7 +438,6 @@
         }
       ],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -630,7 +628,6 @@
       "name": "Varese",
       "slug": "varese",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -647,7 +644,7 @@
         "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:400": {
       "name": "Piacenza",
@@ -843,6 +840,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-13T09:17:59+00:00",
+  "last_check": "2026-12-14T00:54:00+00:00",
   "schema": 2
 }
