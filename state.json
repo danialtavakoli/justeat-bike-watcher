@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-14T14:44:51+00:00",
+  "last_heartbeat": "2026-12-16T05:45:53+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -57,7 +57,6 @@
       "name": "Milan",
       "slug": "milan",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -378,15 +377,13 @@
       "name": "Pescara",
       "slug": "pescara",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:346": {
       "name": "Novara",
@@ -426,6 +423,7 @@
       "name": "Udine",
       "slug": "udine",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -435,6 +433,7 @@
         }
       ],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -724,16 +723,14 @@
       "slug": "ostia",
       "dropdown": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
         "Driver Car / Kombi",
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:590": {
       "name": "Taranto",
@@ -836,6 +833,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-15T12:44:43+00:00",
+  "last_check": "2026-12-16T06:36:06+00:00",
   "schema": 2
 }
