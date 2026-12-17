@@ -122,15 +122,13 @@
       "name": "Rimini",
       "slug": "rimini",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:185": {
       "name": "Modena",
@@ -724,12 +722,10 @@
       "name": "Ostia",
       "slug": "ostia",
       "dropdown": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -835,6 +831,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-17T17:40:33+00:00",
+  "last_check": "2026-12-17T21:50:22+00:00",
   "schema": 2
 }
