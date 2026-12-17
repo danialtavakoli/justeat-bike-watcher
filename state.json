@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-16T05:45:53+00:00",
+  "last_heartbeat": "2026-12-17T10:25:39+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -122,15 +122,13 @@
       "name": "Rimini",
       "slug": "rimini",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:185": {
       "name": "Modena",
@@ -835,6 +833,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-17T04:16:54+00:00",
+  "last_check": "2026-12-17T11:15:51+00:00",
   "schema": 2
 }
