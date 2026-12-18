@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-17T10:25:39+00:00",
+  "last_heartbeat": "2026-12-18T12:19:28+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -831,6 +831,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-18T06:37:53+00:00",
+  "last_check": "2026-12-18T13:09:41+00:00",
   "schema": 2
 }
