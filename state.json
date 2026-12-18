@@ -40,6 +40,7 @@
       "name": "Verona",
       "slug": "verona",
       "dropdown": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "postings": [
@@ -49,6 +50,7 @@
         }
       ],
       "offered": [
+        "Driver Car / Kombi",
         "Driver Scooter"
       ],
       "open": false
@@ -831,6 +833,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-18T13:09:41+00:00",
+  "last_check": "2026-12-18T18:39:36+00:00",
   "schema": 2
 }
