@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-20T16:00:16+00:00",
+  "last_heartbeat": "2026-12-21T21:34:06+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -188,6 +188,7 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
+        "Company Scooter",
         "Driver Scooter"
       ],
       "postings": [
@@ -201,6 +202,7 @@
         }
       ],
       "offered": [
+        "Company Scooter",
         "Driver Scooter"
       ],
       "open": false
@@ -375,15 +377,13 @@
       "name": "Pescara",
       "slug": "pescara",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [],
       "offered": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:346": {
       "name": "Novara",
@@ -831,6 +831,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-21T13:36:53+00:00",
+  "last_check": "2026-12-21T22:24:18+00:00",
   "schema": 2
 }
