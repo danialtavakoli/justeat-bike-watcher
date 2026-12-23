@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-22T22:52:17+00:00",
+  "last_heartbeat": "2026-12-23T22:53:39+00:00",
   "cities": {
     "coid:166": {
       "name": "Monza",
@@ -188,7 +188,6 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
-        "Company Scooter",
         "Driver Scooter"
       ],
       "postings": [
@@ -202,7 +201,6 @@
         }
       ],
       "offered": [
-        "Company Scooter",
         "Driver Scooter"
       ],
       "open": false
@@ -831,6 +829,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-23T18:37:30+00:00",
+  "last_check": "2026-12-23T23:33:48+00:00",
   "schema": 2
 }
