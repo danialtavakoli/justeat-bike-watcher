@@ -188,6 +188,7 @@
       "name": "Rome",
       "slug": "rome",
       "dropdown": [
+        "Company Scooter",
         "Driver Scooter"
       ],
       "postings": [
@@ -201,6 +202,7 @@
         }
       ],
       "offered": [
+        "Company Scooter",
         "Driver Scooter"
       ],
       "open": false
@@ -620,7 +622,6 @@
       "name": "Varese",
       "slug": "varese",
       "dropdown": [
-        "Driver E-Bike",
         "Driver Scooter"
       ],
       "postings": [
@@ -637,7 +638,7 @@
         "Driver E-Bike",
         "Driver Scooter"
       ],
-      "open": true
+      "open": false
     },
     "coid:400": {
       "name": "Piacenza",
@@ -706,13 +707,11 @@
       "name": "Fiumicino",
       "slug": "fiumicino",
       "dropdown": [
-        "Driver Car / Kombi",
-        "Driver Scooter"
+        "Driver Car / Kombi"
       ],
       "postings": [],
       "offered": [
-        "Driver Car / Kombi",
-        "Driver Scooter"
+        "Driver Car / Kombi"
       ],
       "open": false
     },
@@ -829,6 +828,6 @@
       "open": true
     }
   },
-  "last_check": "2026-12-25T03:46:31+00:00",
+  "last_check": "2026-12-25T11:00:39+00:00",
   "schema": 2
 }
